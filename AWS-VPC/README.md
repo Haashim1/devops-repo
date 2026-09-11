@@ -102,7 +102,8 @@ I then created a NAT Gateway inside the public subnet.
 
 The NAT Gateway allows instances in the private subnet to make outbound internet connections without giving those instances public IP addresses.
 
-<img width="1440" height="707" alt="02-nat-gateway-available" src="https://github.com/user-attachments/assets/14857537-6204-4aec-97c1-d98b55c2d05d" />
+<img width="1435" height="634" alt="02-nat-gateway-available" src="https://github.com/user-attachments/assets/6c5d287c-a84d-4535-8942-bf92b1798c2c" />
+
 
 ---
 
